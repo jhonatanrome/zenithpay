@@ -1,0 +1,10 @@
+[run]
+concurrency = greenlet,thread
+source = app
+
+[report]
+show_missing = true
+exclude_lines =
+    pragma: no cover
+    if TYPE_CHECKING:
+    \.\.\.
